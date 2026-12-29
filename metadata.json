@@ -1,0 +1,6 @@
+{
+  "name": "Job Tracker",
+  "description": "Offline-first attendance, overtime, and live salary tracker with dark/light mode, localStorage persistence, JSON backup, and Capacitor Android APK build support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

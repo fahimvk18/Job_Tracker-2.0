@@ -1,0 +1,12 @@
+{
+  "appId": "com.fahimpro.jobtracker",
+  "appName": "Job Tracker",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0B0F14"
+  }
+}
